@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173653">
+<title>التَّنْوِينُ · Tanween | Easy Arabic Level 2</title>
+<style>
+:root{color-scheme:light;--navy:#173653;--teal:#126b65;--paper:#f0f6f5;--line:#d4e2e4;--muted:#455e6d;--sand:#fff8e9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--navy);font:1rem/1.65 system-ui,Arial,sans-serif}
+[lang=ar]{font-family:"Noto Naskh Arabic",Tahoma,Arial,sans-serif}
+[lang=en]{font-family:system-ui,Arial,sans-serif}
+main{width:min(100% - 2rem,760px);margin:1.6rem auto 3rem}
+header{color:white;background:var(--navy);border-radius:1.35rem;padding:1.25rem clamp(1.2rem,5vw,2.5rem);border-block-end:.35rem solid #57b7a9}
+header p{margin:0;color:#cae7e3}
+.brand{font-size:.78rem;font-weight:700;letter-spacing:.13em}
+h1{font-size:clamp(2rem,7vw,3.6rem);line-height:1.38;margin:.15rem 0}
+header .lesson-title{font-size:1rem;font-weight:600}
+.card{margin-top:1rem;padding:clamp(1rem,4vw,2rem);border:1px solid var(--line);background:white;border-radius:1.35rem;box-shadow:0 12px 32px #1736530a}
+.status{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.9rem;font-weight:700;color:var(--teal)}
+progress{display:block;appearance:none;width:100%;height:.47rem;margin:.48rem 0 1.25rem;overflow:hidden;border:0;border-radius:1rem;background:#e4efee}
+progress::-webkit-progress-bar{background:#e4efee}
+progress::-webkit-progress-value{background:var(--teal);border-radius:1rem}
+progress::-moz-progress-bar{background:var(--teal);border-radius:1rem}
+h2{font-size:clamp(1.2rem,4.8vw,1.65rem);margin:0;line-height:1.65}
+.en{font-size:.97rem;color:var(--muted);margin:.12rem 0 .8rem;text-align:right}
+.stimulus{margin:1rem 0;padding:.62rem .55rem;text-align:center;background:var(--sand);border-radius:.9rem;font-size:clamp(1.65rem,6vw,2.9rem);line-height:1.75;overflow-wrap:anywhere}
+.stimulus[lang=en]{font-size:clamp(1.2rem,4vw,1.8rem)}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+.choices.letters{display:flex;justify-content:center;flex-wrap:wrap}
+button{font:inherit;cursor:pointer;min-height:46px;border-radius:.7rem;border:1px solid transparent}
+.option{font:700 clamp(1.3rem,5vw,1.94rem)/1.5 "Noto Naskh Arabic",Tahoma,Arial,sans-serif;color:var(--navy);background:#eff6f6;border-color:var(--line);padding:.42rem .55rem}
+.letters .option{min-width:clamp(3.25rem,12vw,5rem)}
+.option:hover:not(:disabled),.option[aria-checked=true]{background:#d8eeeb;border-color:var(--teal)}
+.option:disabled{cursor:default;opacity:1}
+.option.correct{background:#d9f1e4;border-color:#187345}
+.option.wrong{background:#fdeae6;border-color:#a63d2e}
+button:focus-visible,h2:focus-visible{outline:3px solid #ad632a;outline-offset:3px}
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.05rem}
+.action{padding:.45rem .95rem;background:var(--teal);color:white;font-weight:700}
+.action span{display:block;font-size:.77rem;font-weight:500}
+.action:disabled{background:#e6eded;color:#567078;cursor:default}
+.secondary{background:white;border-color:#8aa6ad;color:var(--navy)}
+.feedback{border-inline-start:.28rem solid var(--teal);padding:.65rem .8rem;background:#edf8f2;margin-top:1rem;border-radius:.55rem}
+.feedback.error{background:#fff0ed;border-color:#a63d2e}
+.feedback p{margin:.12rem 0}
+.feedback strong{display:block}
+.score{font:750 clamp(2.5rem,9vw,4.4rem)/1.2 system-ui,sans-serif;color:var(--teal);margin:.65rem 0;text-align:right}
+.summary{padding:0;list-style:none;margin:1rem 0}
+.summary li{padding:.45rem .6rem;border-block-end:1px solid var(--line);display:flex;justify-content:space-between;gap:.5rem}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.75rem;margin-top:.85rem}
+.pick-card{background:#eff6f6;color:var(--navy);padding:.9rem .55rem;border-color:var(--line);text-align:center}
+.pick-card:hover{background:#d8eeeb;border-color:var(--teal)}
+.pick-card strong,.pick-card span{display:block}
+.pick-card strong{font-size:1.18rem}
+.pick-card span{font-size:.85rem}
+#cardTitle{color:var(--teal);margin:.4rem 0 .7rem}
+.conversation-options{grid-template-columns:1fr}
+.conversation-options .option{font-size:clamp(1.05rem,4vw,1.4rem)}
+[hidden]{display:none!important}
+@media(max-width:420px){main{margin-top:.7rem;width:calc(100% - 1rem)}.action{flex:1}.card{border-radius:1rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="brand" lang="en" dir="ltr">EASY ARABIC / LEVEL 02</p>
+<h1>التَّنْوِينُ</h1>
+<p class="lesson-title" lang="en" dir="ltr">Lesson 6 · Tanween</p>
+</header>
+<section class="card" aria-label="تَدْرِيبُ التَّنْوِينِ">
+<div id="menu">
+ <h2 id="menuTitle" tabindex="-1">اخْتَرْ بِطَاقَةَ التَّدْرِيبِ</h2>
+ <p class="en" lang="en" dir="ltr">Choose a practice card.</p>
+ <div class="card-grid" id="cards"></div>
+</div>
+<div id="assessment" hidden>
+ <button id="back" class="action secondary" type="button">الْبِطَاقَاتُ <span lang="en">Practice cards</span></button>
+ <p id="cardTitle"></p>
+ <div class="status"><span id="count"></span><span id="skill" lang="en" dir="ltr"></span></div>
+ <progress id="progress" aria-label="التَّقَدُّمُ / Progress"></progress>
+ <h2 id="prompt" tabindex="-1"></h2>
+ <p id="translation" class="en" lang="en" dir="ltr"></p>
+ <div id="stimulus" class="stimulus"></div>
+ <div id="choices" class="choices" aria-labelledby="prompt" role="radiogroup"></div>
+ <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+ <div class="actions">
+  <button id="confirm" class="action" type="button" disabled>تَحَقَّقْ مِنْ إِجَابَتِكَ<span lang="en">Check answer</span></button>
+  <button id="next" class="action" type="button" hidden></button>
+ </div>
+</div>
+<div id="results" hidden>
+ <h2 id="resultTitle" tabindex="-1"></h2>
+ <p id="resultSubtitle" class="en" lang="en" dir="ltr"></p>
+ <p id="score" class="score" dir="ltr"></p>
+ <p id="firstScore" hidden></p>
+ <ul id="summary" class="summary"></ul>
+ <div id="speaking" class="feedback" hidden>
+   <strong>تَدْرِيبٌ شَفَهِيٌّ</strong>
+   <p>مَعَ زَمِيلٍ، مَثِّلَا حِوَارًا فِي الْمَطْعَمِ. اطْلُبْ مَاءً أَوْ عَصِيرًا، ثُمَّ اشْكُرْ زَمِيلَكَ وَتَبَادَلَا الْأَدْوَارَ.</p>
+   <p lang="en" dir="ltr">Speaking practice: Role-play a restaurant conversation. Ask for water or juice, thank your partner, then switch roles.</p>
+ </div>
+ <div class="actions">
+  <button id="retry" class="action" type="button">أَعِدِ الْأَسْئِلَةَ الَّتِي أَخْطَأْتَ فِيهَا<span lang="en">Retry missed questions</span></button>
+  <button id="backResults" class="action secondary" type="button">الْبِطَاقَاتُ<span lang="en">Practice cards</span></button>
+  <button id="restart" class="action secondary" type="button">أَعِدِ التَّدْرِيبَ كَامِلًا<span lang="en">Restart full practice</span></button>
+ </div>
+</div>
+</section>
+</main>
+<script id="questions" type="application/json">[{"id": "AR2-L06-T01", "card": "Tanween", "skill": "Identify", "type": "MCQ", "stimulus": "كِتَابٌ", "ar": "مَا نَوْعُ التَّنْوِينِ؟", "en": "Identify the type of Tanween.", "options": ["تَنْوِينُ الْفَتْحِ", "تَنْوِينُ الضَّمِّ", "تَنْوِينُ الْكَسْرِ"], "key": 1, "feedbackAr": "فِي «كِتَابٌ» تَنْوِينُ الضَّمِّ.", "feedbackEn": "This form has Tanween ḍamm."}, {"id": "AR2-L06-T02", "card": "Tanween", "skill": "Identify", "type": "MCQ", "stimulus": "كِتَابًا", "ar": "مَا نَوْعُ التَّنْوِينِ؟", "en": "Identify the type of Tanween.", "options": ["تَنْوِينُ الضَّمِّ", "تَنْوِينُ الْكَسْرِ", "تَنْوِينُ الْفَتْحِ"], "key": 2, "feedbackAr": "فِي «كِتَابًا» تَنْوِينُ الْفَتْحِ.", "feedbackEn": "This form has Tanween fatḥ."}, {"id": "AR2-L06-T03", "card": "Tanween", "skill": "Identify", "type": "MCQ", "stimulus": "كِتَابٍ", "ar": "مَا نَوْعُ التَّنْوِينِ؟", "en": "Identify the type of Tanween.", "options": ["تَنْوِينُ الْكَسْرِ", "تَنْوِينُ الضَّمِّ", "تَنْوِينُ الْفَتْحِ"], "key": 0, "feedbackAr": "فِي «كِتَابٍ» تَنْوِينُ الْكَسْرِ.", "feedbackEn": "This form has Tanween kasr."}, {"id": "AR2-L06-T04", "card": "Tanween", "skill": "Compare", "type": "Complete", "stimulus": "قَلَمٌ", "ar": "مَا صَوْتُ التَّنْوِينِ عِنْدَ الْوَصْلِ؟", "en": "What does the ending sound like in connected speech?", "options": ["-an", "-un", "-in"], "key": 1, "feedbackAr": "تَنْوِينُ الضَّمِّ يُنْطَقُ ‎-un عِنْدَ الْوَصْلِ.", "feedbackEn": "Tanween ḍamm sounds like -un in connected speech."}, {"id": "AR2-L06-T05", "card": "Tanween", "skill": "Compare", "type": "Complete", "stimulus": "حَقِيبَةٌ", "ar": "اخْتَرِ الْكِتَابَةَ بِتَنْوِينِ الْفَتْحِ.", "en": "Choose the correct Tanween fatḥ spelling.", "options": ["حَقِيبَةًا", "حَقِيبَةٍ", "حَقِيبَةً"], "key": 2, "feedbackAr": "لَا نُضِيفُ أَلِفًا بَعْدَ التَّاءِ الْمَرْبُوطَةِ.", "feedbackEn": "Do not add an alif after tāʾ marbūṭah."}, {"id": "AR2-L06-T06", "card": "Tanween", "skill": "Compare", "type": "Complete", "stimulus": "مَاءٌ", "ar": "اخْتَرِ الْكِتَابَةَ بِتَنْوِينِ الْفَتْحِ.", "en": "Choose the correct Tanween fatḥ spelling.", "options": ["مَاءً", "مَاءًا", "مَاءٍ"], "key": 0, "feedbackAr": "لَا نُضِيفُ أَلِفًا أُخْرَى بَعْدَ هَمْزَةٍ سَبَقَتْهَا أَلِفٌ.", "feedbackEn": "Do not add another alif after a final hamzah already preceded by alif."}, {"id": "AR2-L06-T07", "card": "Tanween", "skill": "Apply", "type": "Complete", "stimulus": "أُرِيدُ ___.", "ar": "أَكْمِلْ بِكَلِمَةِ «قَلَم» مَضْبُوطَةً.", "en": "Complete with the correct ending for “a pen.”", "options": ["قَلَمٌ", "قَلَمًا", "قَلَمٍ"], "key": 1, "feedbackAr": "«قَلَمًا» مَفْعُولٌ بِهِ مَنْصُوبٌ.", "feedbackEn": "The direct object takes the accusative ending."}, {"id": "AR2-L06-T08", "card": "Tanween", "skill": "Apply", "type": "Complete", "stimulus": "أَسْكُنُ فِي ___.", "ar": "أَكْمِلْ بِكَلِمَةِ «بَيْت» مَضْبُوطَةً.", "en": "Complete with the correct ending for “a house.”", "options": ["بَيْتٌ", "بَيْتًا", "بَيْتٍ"], "key": 2, "feedbackAr": "«بَيْتٍ» اسْمٌ مَجْرُورٌ بَعْدَ «فِي».", "feedbackEn": "The noun takes the genitive ending after فِي."}, {"id": "AR2-L06-T09", "card": "Tanween", "skill": "Apply", "type": "Complete", "stimulus": "هَذَا ___.", "ar": "أَكْمِلْ بِكَلِمَةِ «كِتَاب» مَضْبُوطَةً.", "en": "Complete with the correct ending for “a book.”", "options": ["كِتَابٌ", "كِتَابًا", "كِتَابٍ"], "key": 0, "feedbackAr": "«كِتَابٌ» خَبَرٌ مَرْفُوعٌ هُنَا.", "feedbackEn": "Here, the indefinite predicate takes the nominative ending."}, {"id": "AR2-L06-T10", "card": "Tanween", "skill": "Apply", "type": "Complete", "stimulus": "قَلَمٌ ← الْقَلَمُ", "ar": "اخْتَرِ الشَّكْلَ الصَّحِيحَ بَعْدَ إِضَافَةِ «أَلْ» إِلَى «بَيْتٌ».", "en": "Add the definite article to بَيْتٌ and choose the correct nominative form.", "options": ["الْبَيْتٌ", "الْبَيْتُ", "بَيْتٌ"], "key": 1, "feedbackAr": "نَحْذِفُ التَّنْوِينَ عِنْدَ إِضَافَةِ «أَلْ».", "feedbackEn": "The definite article removes Tanween."}, {"id": "AR2-L06-V01", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "رَجُلٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a boy", "a man", "a child"], "key": 1, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «رَجُلٌ»: «a man».", "feedbackEn": "رَجُلٌ means “a man”."}, {"id": "AR2-L06-V02", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "جَارٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a friend", "a teacher", "a neighbour"], "key": 2, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «جَارٌ»: «a neighbour».", "feedbackEn": "جَارٌ means “a neighbour”."}, {"id": "AR2-L06-V03", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "مُهَنْدِسٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["an engineer", "a doctor", "a teacher"], "key": 0, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «مُهَنْدِسٌ»: «an engineer».", "feedbackEn": "مُهَنْدِسٌ means “an engineer”."}, {"id": "AR2-L06-V04", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "مَطْعَمٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a hotel", "a restaurant", "a market"], "key": 1, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «مَطْعَمٌ»: «a restaurant».", "feedbackEn": "مَطْعَمٌ means “a restaurant”."}, {"id": "AR2-L06-V05", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "فُنْدُقٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a restaurant", "an airport", "a hotel"], "key": 2, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «فُنْدُقٌ»: «a hotel».", "feedbackEn": "فُنْدُقٌ means “a hotel”."}, {"id": "AR2-L06-V06", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "شَرِكَةٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a company", "a school", "a library"], "key": 0, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «شَرِكَةٌ»: «a company».", "feedbackEn": "شَرِكَةٌ means “a company”."}, {"id": "AR2-L06-V07", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "مَكْتَبَةٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a school", "a library", "a restaurant"], "key": 1, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «مَكْتَبَةٌ»: «a library».", "feedbackEn": "مَكْتَبَةٌ means “a library”."}, {"id": "AR2-L06-V08", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "هَاتِفٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a clock", "a computer", "a phone"], "key": 2, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «هَاتِفٌ»: «a phone».", "feedbackEn": "هَاتِفٌ means “a phone”."}, {"id": "AR2-L06-V09", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "حَاسُوبٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a computer", "a phone", "a notebook"], "key": 0, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «حَاسُوبٌ»: «a computer».", "feedbackEn": "حَاسُوبٌ means “a computer”."}, {"id": "AR2-L06-V10", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "مِفْتَاحٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["a pen", "a key", "a book"], "key": 1, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «مِفْتَاحٌ»: «a key».", "feedbackEn": "مِفْتَاحٌ means “a key”."}, {"id": "AR2-L06-V11", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "تُفَّاحَةٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["an orange", "a banana", "an apple"], "key": 2, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «تُفَّاحَةٌ»: «an apple».", "feedbackEn": "تُفَّاحَةٌ means “an apple”."}, {"id": "AR2-L06-V12", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "بُرْتُقَالَةٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["an orange", "a banana", "an apple"], "key": 0, "feedbackAr": "الْمُطَابَقَةُ الصَّحِيحَةُ لِـ «بُرْتُقَالَةٌ»: «an orange».", "feedbackEn": "بُرْتُقَالَةٌ means “an orange”."}, {"id": "AR2-L06-V13", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "أُرِيدُ ___، مِنْ فَضْلِكَ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “water”.", "options": ["خُبْزًا", "مَاءً", "قَلَمًا"], "key": 1, "feedbackAr": "أُرِيدُ مَاءً، مِنْ فَضْلِكَ.", "feedbackEn": "مَاءً matches “water” in this sentence."}, {"id": "AR2-L06-V14", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "أَشْرَبُ ___ بَعْدَ الْفَطُورِ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “juice”.", "options": ["خُبْزًا", "دَفْتَرًا", "عَصِيرًا"], "key": 2, "feedbackAr": "أَشْرَبُ عَصِيرًا بَعْدَ الْفَطُورِ.", "feedbackEn": "عَصِيرًا matches “juice” in this sentence."}, {"id": "AR2-L06-V15", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "أَحْمِلُ ___ إِلَى الْمَدْرَسَةِ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “a bag”.", "options": ["حَقِيبَةً", "سَاعَةً", "وَجْبَةً"], "key": 0, "feedbackAr": "أَحْمِلُ حَقِيبَةً إِلَى الْمَدْرَسَةِ.", "feedbackEn": "حَقِيبَةً matches “a bag” in this sentence."}, {"id": "AR2-L06-V16", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "أَكْتُبُ بِـ ___.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “a pen”.", "options": ["مِفْتَاحٍ", "قَلَمٍ", "كُرْسِيٍّ"], "key": 1, "feedbackAr": "أَكْتُبُ بِـ قَلَمٍ.", "feedbackEn": "قَلَمٍ matches “a pen” in this sentence."}, {"id": "AR2-L06-V17", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "أَجْلِسُ عَلَى ___.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “a chair”.", "options": ["هَاتِفٍ", "قَلَمٍ", "كُرْسِيٍّ"], "key": 2, "feedbackAr": "أَجْلِسُ عَلَى كُرْسِيٍّ.", "feedbackEn": "كُرْسِيٍّ matches “a chair” in this sentence."}, {"id": "AR2-L06-V18", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "نَتَنَاوَلُ ___ فِي الْمَطْعَمِ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “a meal”.", "options": ["وَجْبَةً", "حَقِيبَةً", "سَاعَةً"], "key": 0, "feedbackAr": "نَتَنَاوَلُ وَجْبَةً فِي الْمَطْعَمِ.", "feedbackEn": "وَجْبَةً matches “a meal” in this sentence."}, {"id": "AR2-L06-V19", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "هَذَا دَرْسٌ ___.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “easy”.", "options": ["طَوِيلٌ", "سَهْلٌ", "قَدِيمٌ"], "key": 1, "feedbackAr": "هَذَا دَرْسٌ سَهْلٌ.", "feedbackEn": "سَهْلٌ matches “easy” in this sentence."}, {"id": "AR2-L06-V20", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "قَرَأْتُ كِتَابًا ___.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “useful”.", "options": ["صَغِيرًا", "قَدِيمًا", "مُفِيدًا"], "key": 2, "feedbackAr": "قَرَأْتُ كِتَابًا مُفِيدًا.", "feedbackEn": "مُفِيدًا matches “useful” in this sentence."}, {"id": "AR2-L06-C01", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "شُكْرًا جَزِيلًا.", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["عِنْدِي كِتَابٌ جَدِيدٌ.", "عَفْوًا.", "أُرِيدُ عَصِيرًا."], "key": 1, "feedbackAr": "«عَفْوًا» رَدٌّ عَلَى الشُّكْرِ.", "feedbackEn": "عَفْوًا means “you’re welcome.”"}, {"id": "AR2-L06-C02", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "هَلْ عِنْدَكَ هَاتِفٌ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["نَعَمْ، أَنَا طَالِبٌ.", "عِنْدِي كِتَابٌ جَدِيدٌ.", "نَعَمْ، عِنْدِي هَاتِفٌ."], "key": 2, "feedbackAr": "الرَّدُّ يُؤَكِّدُ وُجُودَ الْهَاتِفِ.", "feedbackEn": "The reply confirms that you have a phone."}, {"id": "AR2-L06-C03", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "أَيْنَ تَسْكُنُ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["أَسْكُنُ فِي بَيْتٍ جَمِيلٍ.", "أَعْمَلُ فِي شَرِكَةٍ كَبِيرَةٍ.", "أَكْتُبُ بِقَلَمٍ أَزْرَقَ."], "key": 0, "feedbackAr": "نَذْكُرُ مَكَانَ السَّكَنِ.", "feedbackEn": "Give your place of residence."}, {"id": "AR2-L06-C04", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "أَيْنَ تَعْمَلُ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["أَسْكُنُ فِي بَيْتٍ جَمِيلٍ.", "أَعْمَلُ فِي شَرِكَةٍ كَبِيرَةٍ.", "أُرِيدُ عَصِيرًا."], "key": 1, "feedbackAr": "نَذْكُرُ مَكَانَ الْعَمَلِ.", "feedbackEn": "Give your place of work."}, {"id": "AR2-L06-C05", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "أَيْنَ تَدْرُسُ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["قَرَأْتُ كِتَابًا مُفِيدًا.", "مَسَاءً أَرْجِعُ إِلَى الْبَيْتِ.", "أَدْرُسُ فِي مَدْرَسَةٍ."], "key": 2, "feedbackAr": "نَذْكُرُ مَكَانَ الدِّرَاسَةِ.", "feedbackEn": "Say where you study."}, {"id": "AR2-L06-C06", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "مَاذَا قَرَأْتَ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["قَرَأْتُ كِتَابًا مُفِيدًا.", "اشْتَرَيْتُ حَقِيبَةً جَدِيدَةً.", "أَسْكُنُ فِي بَيْتٍ جَمِيلٍ."], "key": 0, "feedbackAr": "نَذْكُرُ مَا قَرَأْنَاهُ.", "feedbackEn": "Name what you read."}, {"id": "AR2-L06-C07", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "مَاذَا اشْتَرَيْتَ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["قَرَأْتُ كِتَابًا مُفِيدًا.", "اشْتَرَيْتُ حَقِيبَةً جَدِيدَةً.", "أَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا."], "key": 1, "feedbackAr": "نَذْكُرُ مَا اشْتَرَيْنَاهُ.", "feedbackEn": "Name what you bought."}, {"id": "AR2-L06-C08", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "هَلْ تَتَكَلَّمُ الْعَرَبِيَّةَ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["هَذَا دَرْسٌ سَهْلٌ.", "أَعْمَلُ فِي شَرِكَةٍ كَبِيرَةٍ.", "أَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا."], "key": 2, "feedbackAr": "«قَلِيلًا» تُبَيِّنُ مِقْدَارَ التَّكَلُّمِ.", "feedbackEn": "قَلِيلًا indicates how much Arabic you speak."}, {"id": "AR2-L06-C09", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "فِي الْمَطْعَمِ", "ar": "اطْلُبْ مَاءً بِأَدَبٍ.", "en": "Ask politely for water.", "options": ["أُرِيدُ مَاءً، مِنْ فَضْلِكَ.", "أُرِيدُ عَصِيرًا.", "أُرِيدُ قَلَمًا."], "key": 0, "feedbackAr": "«مِنْ فَضْلِكَ» عِبَارَةُ تَلَطُّفٍ فِي الطَّلَبِ.", "feedbackEn": "مِنْ فَضْلِكَ means “please.”"}, {"id": "AR2-L06-C10", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "فِي الْمَطْعَمِ", "ar": "اطْلُبْ عَصِيرًا.", "en": "Ask for juice.", "options": ["أُرِيدُ مَاءً.", "أُرِيدُ عَصِيرًا.", "أُرِيدُ قَلَمًا."], "key": 1, "feedbackAr": "«عَصِيرًا» هُوَ الشَّرَابُ الْمَطْلُوبُ.", "feedbackEn": "عَصِيرًا means “juice.”"}, {"id": "AR2-L06-C11", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "فِي الْفَصْلِ", "ar": "قُلْ إِنَّكَ تُرِيدُ قَلَمًا.", "en": "Say you would like a pen.", "options": ["عِنْدِي كِتَابٌ جَدِيدٌ.", "أُرِيدُ عَصِيرًا.", "أُرِيدُ قَلَمًا."], "key": 2, "feedbackAr": "«أُرِيدُ» لِطَلَبِ الشَّيْءِ.", "feedbackEn": "أُرِيدُ means “I want.”"}, {"id": "AR2-L06-C12", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "فِي الْعَمَلِ", "ar": "قُلْ إِنَّكَ تَذْهَبُ إِلَى الْعَمَلِ صَبَاحًا.", "en": "Say you go to work in the morning.", "options": ["صَبَاحًا أَذْهَبُ إِلَى الْعَمَلِ.", "مَسَاءً أَرْجِعُ إِلَى الْبَيْتِ.", "أَدْرُسُ فِي مَدْرَسَةٍ."], "key": 0, "feedbackAr": "«صَبَاحًا» تُحَدِّدُ وَقْتَ الذَّهَابِ.", "feedbackEn": "صَبَاحًا means “in the morning.”"}, {"id": "AR2-L06-C13", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "نِهَايَةُ اللِّقَاءِ", "ar": "قُلْ إِنَّكَ سَتَرَى زَمِيلَكَ غَدًا.", "en": "Say you will see your classmate tomorrow.", "options": ["أَتَمَنَّى لَكَ يَوْمًا سَعِيدًا.", "أَرَاكَ غَدًا، إِنْ شَاءَ اللَّهُ.", "أَهْلًا وَسَهْلًا."], "key": 1, "feedbackAr": "«غَدًا» تُحَدِّدُ وَقْتَ اللِّقَاءِ التَّالِي.", "feedbackEn": "غَدًا means “tomorrow.”"}, {"id": "AR2-L06-C14", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "تَمَنٍّ", "ar": "تَمَنَّ لِزَمِيلِكَ يَوْمًا سَعِيدًا.", "en": "Wish your classmate a happy day.", "options": ["أَنَا طَالِبٌ.", "هَذَا دَرْسٌ سَهْلٌ.", "أَتَمَنَّى لَكَ يَوْمًا سَعِيدًا."], "key": 2, "feedbackAr": "«أَتَمَنَّى لَكَ» تُسْتَعْمَلُ لِلتَّعْبِيرِ عَنْ أُمْنِيَةٍ لِلْآخَرِ.", "feedbackEn": "أَتَمَنَّى لَكَ means “I wish you.”"}, {"id": "AR2-L06-C15", "card": "Conversation", "skill": "Dialogue order", "type": "Complete", "stimulus": "الطَّلَبُ ← الشُّكْرُ", "ar": "اخْتَرِ التَّرْتِيبَ: اطْلُبْ مَاءً، ثُمَّ اشْكُرِ الْبَائِعَ.", "en": "Choose the order: request water, then thank the seller.", "options": ["أُرِيدُ مَاءً، مِنْ فَضْلِكَ. ثُمَّ: شُكْرًا جَزِيلًا.", "شُكْرًا جَزِيلًا. ثُمَّ: أُرِيدُ مَاءً، مِنْ فَضْلِكَ.", "أُرِيدُ عَصِيرًا. ثُمَّ: شُكْرًا جَزِيلًا."], "key": 0, "feedbackAr": "الطَّلَبُ أَوَّلًا وَالشُّكْرُ بَعْدَهُ.", "feedbackEn": "Request water first, then thank the seller."}]</script>
+<script>
+"use strict";
+const questions = JSON.parse(document.getElementById("questions").textContent);
+const el = Object.fromEntries(
+  ["menu","menuTitle","cards","cardTitle","back","backResults","speaking","assessment","count","skill","progress","prompt","translation","stimulus","choices","feedback","confirm","next","results","resultTitle","resultSubtitle","score","firstScore","summary","retry","restart"]
+  .map(id => [id, document.getElementById(id)])
+);
+const cardNames = {Tanween:"التَّنْوِينُ",Vocabulary:"الْمُفْرَدَاتُ",Conversation:"الْمُحَادَثَةُ"};
+const cards = Object.fromEntries(Object.keys(cardNames).map(card=>[card,questions.filter(q=>q.card===card)]));
+let activeCard;
+const labels = {Identify:"التَّعَرُّفُ · Identify",Compare:"الْمُقَارَنَةُ · Compare",Apply:"التَّطْبِيقُ · Apply",Syllable:"الْمَقْطَعُ السَّاكِنُ · Closed syllable",Meaning:"الْمَعْنَى · Meaning",Context:"السِّيَاقُ · Context","Appropriate reply":"الرَّدُّ الْمُنَاسِبُ · Appropriate reply","Situational language":"التَّعْبِيرُ الْمُنَاسِبُ · Situational language","Dialogue order":"تَرْتِيبُ الْحِوَارِ · Dialogue order"};
+let set, index, answers, selected, locked, isRetry, firstScore, missed;
+function start(items, retry=false) {
+  set=items;
+  el.menu.hidden=true;
+  el.cardTitle.textContent=cardNames[activeCard]+" · "+activeCard;
+  index=0;
+  answers=[];
+  isRetry=retry;
+  if(!retry) firstScore=null;
+  el.assessment.hidden=false;
+  el.results.hidden=true;
+  showQuestion();
+}
+function select(i, moveFocus=false) {
+  if(locked) return;
+  selected=i;
+  for(const [j, button] of [...el.choices.children].entries()) {
+    button.setAttribute("aria-checked",String(i===j));
+    button.tabIndex=i===j?0:-1;
+  }
+  el.confirm.disabled=false;
+  if(moveFocus) el.choices.children[i].focus();
+}
+function showQuestion() {
+  const q=set[index];
+  selected=null;
+  locked=false;
+  el.count.textContent=`${index+1} / ${set.length}`;
+  el.skill.textContent=labels[q.skill].split(" · ")[1];
+  el.progress.max=set.length;
+  el.progress.value=index;
+  el.prompt.textContent=q.ar;
+  el.translation.textContent=q.en;
+  el.stimulus.textContent=q.stimulus;
+  el.stimulus.lang=/[\u0600-\u06ff]/u.test(q.stimulus)?"ar":"en";
+  el.stimulus.dir=el.stimulus.lang==="ar"?"rtl":"ltr";
+  el.choices.classList.toggle("letters",q.type==="Tap letter");
+  el.choices.classList.toggle("conversation-options",q.card==="Conversation");
+  el.choices.replaceChildren(...q.options.map((option,i)=>{
+    const b=document.createElement("button");
+    b.type="button"; b.className="option"; b.lang=/[\u0600-\u06ff]/u.test(option)?"ar":"en"; b.dir=b.lang==="ar"?"rtl":"ltr"; b.textContent=option;
+    b.setAttribute("role","radio"); b.setAttribute("aria-checked","false");
+    b.tabIndex=i===0?0:-1;
+    b.addEventListener("click",()=>select(i));
+    return b;
+  }));
+  el.confirm.hidden=false; el.confirm.disabled=true;
+  el.next.hidden=true; el.feedback.hidden=true;
+  el.prompt.focus({preventScroll:true});
+}
+el.choices.addEventListener("keydown",event=>{
+  const step={ArrowRight:-1,ArrowLeft:1,ArrowDown:1,ArrowUp:-1}[event.key];
+  if(step===undefined || locked) return;
+  event.preventDefault();
+  const buttons=[...el.choices.children];
+  const current=buttons.indexOf(document.activeElement);
+  select((current+step+buttons.length)%buttons.length,true);
+});
+el.confirm.addEventListener("click",()=>{
+  if(selected===null || locked) return;
+  locked=true;
+  const q=set[index], correct=selected===q.key;
+  answers.push(correct);
+  el.progress.value=index+1;
+  for(const [i,b] of [...el.choices.children].entries()){
+    b.disabled=true;
+    if(i===q.key) b.classList.add("correct");
+    else if(i===selected) b.classList.add("wrong");
+  }
+  const heading=document.createElement("strong"), ar=document.createElement("p"), en=document.createElement("p");
+  heading.textContent=correct?"إِجَابَةٌ صَحِيحَةٌ":"الْإِجَابَةُ الصَّحِيحَةُ: "+q.options[q.key];
+  ar.textContent=q.feedbackAr;
+  en.lang="en"; en.dir="ltr"; en.className="en";
+  en.textContent=(correct?"Correct. ":"Correct answer: "+q.options[q.key]+". ")+q.feedbackEn;
+  el.feedback.replaceChildren(heading,ar,en);
+  el.feedback.classList.toggle("error",!correct);
+  el.feedback.hidden=false;
+  el.confirm.hidden=true;
+  el.next.replaceChildren(document.createTextNode(index+1===set.length?"اِعْرِضِ النَّتِيجَةَ":"السُّؤَالُ التَّالِي"));
+  const sub=document.createElement("span");
+  sub.lang="en"; sub.textContent=index+1===set.length?"View result":"Next question";
+  el.next.append(sub);
+  el.next.hidden=false; el.next.focus();
+});
+el.next.addEventListener("click",()=>{
+  if(!locked) return;
+  index++;
+  if(index<set.length) showQuestion();
+  else showResults();
+});
+function showResults(){
+  const points=answers.filter(Boolean).length;
+  if(!isRetry && firstScore===null) firstScore=points;
+  missed=set.filter((_,i)=>!answers[i]);
+  el.assessment.hidden=true; el.results.hidden=false;
+  el.resultTitle.textContent=isRetry?"نَتِيجَةُ الْإِعَادَةِ":"نَتِيجَةُ التَّدْرِيبِ";
+  el.resultSubtitle.textContent=isRetry?"Retry result":"Full practice result";
+  el.score.textContent=`${points} / ${set.length}`;
+  el.firstScore.hidden=!isRetry;
+  el.firstScore.textContent=`نَتِيجَةُ الْمُحَاوَلَةِ الْكَامِلَةِ · Full attempt: ${firstScore} / ${cards[activeCard].length}`;
+  el.summary.replaceChildren();
+  for(const [skill,label] of Object.entries(labels)){
+    const marks=answers.filter((_,i)=>set[i].skill===skill);
+    if(!marks.length) continue;
+    const li=document.createElement("li"), topic=document.createElement("span"), n=document.createElement("strong");
+    topic.textContent=label; n.dir="ltr"; n.textContent=`${marks.filter(Boolean).length} / ${marks.length}`;
+    li.append(topic,n); el.summary.append(li);
+  }
+  el.retry.hidden=!missed.length;
+  el.speaking.hidden=activeCard!=="Conversation" || isRetry;
+  el.resultTitle.focus();
+}
+el.retry.addEventListener("click",()=>{if(missed.length) start(missed,true)});
+el.restart.addEventListener("click",()=>start(cards[activeCard]));
+function showMenu(){
+  el.assessment.hidden=true; el.results.hidden=true; el.menu.hidden=false;
+  el.menuTitle.focus({preventScroll:true});
+}
+el.back.addEventListener("click",showMenu);
+el.backResults.addEventListener("click",showMenu);
+el.cards.replaceChildren(...Object.entries(cards).map(([card,items])=>{
+  const button=document.createElement("button");
+  button.type="button"; button.className="pick-card";
+  const ar=document.createElement("strong"), en=document.createElement("span");
+  ar.textContent=cardNames[card]; en.lang="en"; en.dir="ltr";
+  en.textContent=(card)+" · "+items.length+" questions";
+  button.append(ar,en);
+  button.addEventListener("click",()=>{activeCard=card;start(items)});
+  return button;
+}));
+</script>
+</body>
+</html>

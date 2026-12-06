@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173653">
+<title>أَقْسَامُ الْكَلِمَةِ · Parts of Speech | Easy Arabic Level 2</title>
+<style>
+:root{color-scheme:light;--navy:#173653;--teal:#126b65;--paper:#f0f6f5;--line:#d4e2e4;--muted:#455e6d;--sand:#fff8e9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--navy);font:1rem/1.65 system-ui,Arial,sans-serif}
+[lang=ar]{font-family:"Noto Naskh Arabic",Tahoma,Arial,sans-serif}
+[lang=en]{font-family:system-ui,Arial,sans-serif}
+main{width:min(100% - 2rem,760px);margin:1.6rem auto 3rem}
+header{color:white;background:var(--navy);border-radius:1.35rem;padding:1.25rem clamp(1.2rem,5vw,2.5rem);border-block-end:.35rem solid #57b7a9}
+header p{margin:0;color:#cae7e3}
+.brand{font-size:.78rem;font-weight:700;letter-spacing:.13em}
+h1{font-size:clamp(2rem,7vw,3.6rem);line-height:1.38;margin:.15rem 0}
+header .lesson-title{font-size:1rem;font-weight:600}
+.card{margin-top:1rem;padding:clamp(1rem,4vw,2rem);border:1px solid var(--line);background:white;border-radius:1.35rem;box-shadow:0 12px 32px #1736530a}
+.status{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.9rem;font-weight:700;color:var(--teal)}
+progress{display:block;appearance:none;width:100%;height:.47rem;margin:.48rem 0 1.25rem;overflow:hidden;border:0;border-radius:1rem;background:#e4efee}
+progress::-webkit-progress-bar{background:#e4efee}
+progress::-webkit-progress-value{background:var(--teal);border-radius:1rem}
+progress::-moz-progress-bar{background:var(--teal);border-radius:1rem}
+h2{font-size:clamp(1.2rem,4.8vw,1.65rem);margin:0;line-height:1.65}
+.en{font-size:.97rem;color:var(--muted);margin:.12rem 0 .8rem;text-align:right}
+.stimulus{margin:1rem 0;padding:.62rem .55rem;text-align:center;background:var(--sand);border-radius:.9rem;font-size:clamp(1.65rem,6vw,2.9rem);line-height:1.75;overflow-wrap:anywhere}
+.stimulus[lang=en]{font-size:clamp(1.2rem,4vw,1.8rem)}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+.choices.letters{display:flex;justify-content:center;flex-wrap:wrap}
+button{font:inherit;cursor:pointer;min-height:46px;border-radius:.7rem;border:1px solid transparent}
+.option{font:700 clamp(1.3rem,5vw,1.94rem)/1.5 "Noto Naskh Arabic",Tahoma,Arial,sans-serif;color:var(--navy);background:#eff6f6;border-color:var(--line);padding:.42rem .55rem}
+.letters .option{min-width:clamp(3.25rem,12vw,5rem)}
+.option:hover:not(:disabled),.option[aria-checked=true]{background:#d8eeeb;border-color:var(--teal)}
+.option:disabled{cursor:default;opacity:1}
+.option.correct{background:#d9f1e4;border-color:#187345}
+.option.wrong{background:#fdeae6;border-color:#a63d2e}
+button:focus-visible,h2:focus-visible{outline:3px solid #ad632a;outline-offset:3px}
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.05rem}
+.action{padding:.45rem .95rem;background:var(--teal);color:white;font-weight:700}
+.action span{display:block;font-size:.77rem;font-weight:500}
+.action:disabled{background:#e6eded;color:#567078;cursor:default}
+.secondary{background:white;border-color:#8aa6ad;color:var(--navy)}
+.feedback{border-inline-start:.28rem solid var(--teal);padding:.65rem .8rem;background:#edf8f2;margin-top:1rem;border-radius:.55rem}
+.feedback.error{background:#fff0ed;border-color:#a63d2e}
+.feedback p{margin:.12rem 0}
+.feedback strong{display:block}
+.score{font:750 clamp(2.5rem,9vw,4.4rem)/1.2 system-ui,sans-serif;color:var(--teal);margin:.65rem 0;text-align:right}
+.summary{padding:0;list-style:none;margin:1rem 0}
+.summary li{padding:.45rem .6rem;border-block-end:1px solid var(--line);display:flex;justify-content:space-between;gap:.5rem}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.75rem;margin-top:.85rem}
+.pick-card{background:#eff6f6;color:var(--navy);padding:.9rem .55rem;border-color:var(--line);text-align:center}
+.pick-card:hover{background:#d8eeeb;border-color:var(--teal)}
+.pick-card strong,.pick-card span{display:block}
+.pick-card strong{font-size:1.18rem}
+.pick-card span{font-size:.85rem}
+#cardTitle{color:var(--teal);margin:.4rem 0 .7rem}
+.conversation-options{grid-template-columns:1fr}
+.conversation-options .option{font-size:clamp(1.05rem,4vw,1.4rem)}
+[hidden]{display:none!important}
+@media(max-width:420px){main{margin-top:.7rem;width:calc(100% - 1rem)}.action{flex:1}.card{border-radius:1rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="brand" lang="en" dir="ltr">EASY ARABIC / LEVEL 02</p>
+<h1>أَقْسَامُ الْكَلِمَةِ</h1>
+<p class="lesson-title" lang="en" dir="ltr">Lesson 7 · Parts of Speech</p>
+</header>
+<section class="card" aria-label="تَدْرِيبُ أَقْسَامِ الْكَلِمَةِ">
+<div id="menu">
+ <h2 id="menuTitle" tabindex="-1">اخْتَرْ بِطَاقَةَ التَّدْرِيبِ</h2>
+ <p class="en" lang="en" dir="ltr">Choose a practice card.</p>
+ <div class="card-grid" id="cards"></div>
+</div>
+<div id="assessment" hidden>
+ <button id="back" class="action secondary" type="button">الْبِطَاقَاتُ <span lang="en">Practice cards</span></button>
+ <p id="cardTitle"></p>
+ <div class="status"><span id="count"></span><span id="skill" lang="en" dir="ltr"></span></div>
+ <progress id="progress" aria-label="التَّقَدُّمُ / Progress"></progress>
+ <h2 id="prompt" tabindex="-1"></h2>
+ <p id="translation" class="en" lang="en" dir="ltr"></p>
+ <div id="stimulus" class="stimulus"></div>
+ <div id="choices" class="choices" aria-labelledby="prompt" role="radiogroup"></div>
+ <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+ <div class="actions">
+  <button id="confirm" class="action" type="button" disabled>تَحَقَّقْ مِنْ إِجَابَتِكَ<span lang="en">Check answer</span></button>
+  <button id="next" class="action" type="button" hidden></button>
+ </div>
+</div>
+<div id="results" hidden>
+ <h2 id="resultTitle" tabindex="-1"></h2>
+ <p id="resultSubtitle" class="en" lang="en" dir="ltr"></p>
+ <p id="score" class="score" dir="ltr"></p>
+ <p id="firstScore" hidden></p>
+ <ul id="summary" class="summary"></ul>
+ <div id="speaking" class="feedback" hidden>
+   <strong>تَدْرِيبٌ شَفَهِيٌّ</strong>
+   <p>مَعَ زَمِيلٍ، مَثِّلَا حِوَارًا فِي الْفَصْلِ. حَيِّ زَمِيلَكَ، وَاسْأَلْهُ مَاذَا يَدْرُسُ وَأَيْنَ قَلَمُهُ، ثُمَّ تَبَادَلَا الْأَدْوَارَ.</p>
+   <p lang="en" dir="ltr">Speaking practice: Role-play a classroom conversation. Greet your partner and ask what they study and where their pen is. Then switch roles.</p>
+ </div>
+ <div class="actions">
+  <button id="retry" class="action" type="button">أَعِدِ الْأَسْئِلَةَ الَّتِي أَخْطَأْتَ فِيهَا<span lang="en">Retry missed questions</span></button>
+  <button id="backResults" class="action secondary" type="button">الْبِطَاقَاتُ<span lang="en">Practice cards</span></button>
+  <button id="restart" class="action secondary" type="button">أَعِدِ التَّدْرِيبَ كَامِلًا<span lang="en">Restart full practice</span></button>
+ </div>
+</div>
+</section>
+</main>
+<script id="questions" type="application/json">[{"id": "AR2-L07-P01", "card": "Parts", "skill": "Identify", "type": "MCQ", "stimulus": "مُعَلِّمٌ", "ar": "صَنِّفِ الْكَلِمَةَ.", "en": "Classify the word.", "options": ["فِعْلٌ", "اسْمٌ", "حَرْفٌ"], "key": 1, "feedbackAr": "يَدُلُّ عَلَى شَخْصٍ.", "feedbackEn": "It names a person."}, {"id": "AR2-L07-P02", "card": "Parts", "skill": "Identify", "type": "MCQ", "stimulus": "كَتَبَ", "ar": "صَنِّفِ الْكَلِمَةَ.", "en": "Classify the word.", "options": ["اسْمٌ", "حَرْفٌ", "فِعْلٌ"], "key": 2, "feedbackAr": "يَدُلُّ عَلَى حَدَثٍ فِي الْمَاضِي.", "feedbackEn": "It describes a past action."}, {"id": "AR2-L07-P03", "card": "Parts", "skill": "Identify", "type": "MCQ", "stimulus": "إِلَى", "ar": "صَنِّفِ الْكَلِمَةَ.", "en": "Classify the word.", "options": ["حَرْفٌ", "اسْمٌ", "فِعْلٌ"], "key": 0, "feedbackAr": "حَرْفُ جَرٍّ يَدُلُّ عَلَى الْوِجْهَةِ هُنَا.", "feedbackEn": "It is a preposition marking a destination."}, {"id": "AR2-L07-P04", "card": "Parts", "skill": "Identify", "type": "MCQ", "stimulus": "جَمِيلٌ", "ar": "صَنِّفِ الْكَلِمَةَ.", "en": "Classify the word.", "options": ["فِعْلٌ", "اسْمٌ", "حَرْفٌ"], "key": 1, "feedbackAr": "الصِّفَةُ «جَمِيلٌ» تَدْخُلُ فِي قِسْمِ الِاسْمِ.", "feedbackEn": "Arabic grammar classifies adjectives under the noun category."}, {"id": "AR2-L07-P05", "card": "Parts", "skill": "Compare", "type": "Complete", "stimulus": "ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ.", "ar": "مَا الْفِعْلُ فِي الْجُمْلَةِ؟", "en": "Which word is the verb?", "options": ["الطَّالِبُ", "إِلَى", "ذَهَبَ"], "key": 2, "feedbackAr": "«ذَهَبَ» فِعْلٌ مَاضٍ.", "feedbackEn": "ذَهَبَ is a past-tense verb."}, {"id": "AR2-L07-P06", "card": "Parts", "skill": "Compare", "type": "Complete", "stimulus": "الْكِتَابُ عَلَى الطَّاوِلَةِ.", "ar": "مَا حَرْفُ الْجَرِّ؟", "en": "Which word is the preposition?", "options": ["عَلَى", "الْكِتَابُ", "الطَّاوِلَةِ"], "key": 0, "feedbackAr": "«عَلَى» حَرْفُ جَرٍّ.", "feedbackEn": "عَلَى is the preposition."}, {"id": "AR2-L07-P07", "card": "Parts", "skill": "Compare", "type": "Complete", "stimulus": "هُوَ / هَلْ / يَفْهَمُ", "ar": "أَيُّ كَلِمَةٍ اسْمٌ فِي النَّحْوِ الْعَرَبِيِّ؟", "en": "Which is a noun-category word in Arabic grammar?", "options": ["هَلْ", "هُوَ", "يَفْهَمُ"], "key": 1, "feedbackAr": "«هُوَ» ضَمِيرٌ، وَالضَّمَائِرُ مِنْ قِسْمِ الِاسْمِ.", "feedbackEn": "هُوَ is a pronoun; pronouns belong to the noun category."}, {"id": "AR2-L07-P08", "card": "Parts", "skill": "Apply", "type": "Complete", "stimulus": "ذَهَبَ الْوَلَدُ ___ السُّوقِ.", "ar": "أَكْمِلْ بِحَرْفٍ يَدُلُّ عَلَى الْوِجْهَةِ.", "en": "Complete with the particle meaning “to.”", "options": ["مِنْ", "عَنْ", "إِلَى"], "key": 2, "feedbackAr": "«إِلَى» تُبَيِّنُ الْوِجْهَةَ.", "feedbackEn": "إِلَى marks the destination."}, {"id": "AR2-L07-P09", "card": "Parts", "skill": "Apply", "type": "Complete", "stimulus": "___ الطَّالِبُ الدَّرْسَ أَمْسِ.", "ar": "اخْتَرْ فِعْلًا مَاضِيًا يُنَاسِبُ الْجُمْلَةَ.", "en": "Choose a past-tense verb that fits the sentence.", "options": ["قَرَأَ", "يَقْرَأُ", "اِقْرَأْ"], "key": 0, "feedbackAr": "«قَرَأَ» فِعْلٌ مَاضٍ، وَ«أَمْسِ» تُحَدِّدُ الزَّمَنَ.", "feedbackEn": "قَرَأَ is past tense and fits “yesterday.”"}, {"id": "AR2-L07-P10", "card": "Parts", "skill": "Apply", "type": "Complete", "stimulus": "___ طَالِبٌ مُجْتَهِدٌ.", "ar": "اخْتَرْ ضَمِيرًا مُنَاسِبًا لِبِدَايَةِ الْجُمْلَةِ.", "en": "Choose a pronoun to start the sentence.", "options": ["فِي", "هُوَ", "كَتَبَ"], "key": 1, "feedbackAr": "«هُوَ» ضَمِيرٌ يَقَعُ مُبْتَدَأً هُنَا.", "feedbackEn": "هُوَ is the pronoun that starts this nominal sentence."}, {"id": "AR2-L07-V01", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "طَالِبٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["teacher", "student", "doctor"], "key": 1, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «طَالِبٌ»: «student».", "feedbackEn": "طَالِبٌ means “student”."}, {"id": "AR2-L07-V02", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "مُعَلِّمٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["student", "engineer", "teacher"], "key": 2, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «مُعَلِّمٌ»: «teacher».", "feedbackEn": "مُعَلِّمٌ means “teacher”."}, {"id": "AR2-L07-V03", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "طَبِيبٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["doctor", "engineer", "father"], "key": 0, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «طَبِيبٌ»: «doctor».", "feedbackEn": "طَبِيبٌ means “doctor”."}, {"id": "AR2-L07-V04", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "مُهَنْدِسٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["doctor", "engineer", "student"], "key": 1, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «مُهَنْدِسٌ»: «engineer».", "feedbackEn": "مُهَنْدِسٌ means “engineer”."}, {"id": "AR2-L07-V05", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "وَلَدٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["girl", "father", "boy"], "key": 2, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «وَلَدٌ»: «boy».", "feedbackEn": "وَلَدٌ means “boy”."}, {"id": "AR2-L07-V06", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "أَبٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["father", "mother", "boy"], "key": 0, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «أَبٌ»: «father».", "feedbackEn": "أَبٌ means “father”."}, {"id": "AR2-L07-V07", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "مَسْجِدٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["market", "mosque", "school"], "key": 1, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «مَسْجِدٌ»: «mosque».", "feedbackEn": "مَسْجِدٌ means “mosque”."}, {"id": "AR2-L07-V08", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "دَفْتَرٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["pen", "book", "notebook"], "key": 2, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «دَفْتَرٌ»: «notebook».", "feedbackEn": "دَفْتَرٌ means “notebook”."}, {"id": "AR2-L07-V09", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "سَعَادَةٌ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["happiness", "school", "water"], "key": 0, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «سَعَادَةٌ»: «happiness».", "feedbackEn": "سَعَادَةٌ means “happiness”."}, {"id": "AR2-L07-V10", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "رَجَعَ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["he went", "he returned", "he sat"], "key": 1, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «رَجَعَ»: «he returned».", "feedbackEn": "رَجَعَ means “he returned”."}, {"id": "AR2-L07-V11", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "سَمِعَ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["he wrote", "he ate", "he heard"], "key": 2, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «سَمِعَ»: «he heard».", "feedbackEn": "سَمِعَ means “he heard”."}, {"id": "AR2-L07-V12", "card": "Vocabulary", "skill": "Meaning", "type": "MCQ", "stimulus": "يَتَكَلَّمُ", "ar": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟", "en": "Choose the meaning of this word.", "options": ["he speaks", "he works", "he understands"], "key": 0, "feedbackAr": "التَّرْجَمَةُ الصَّحِيحَةُ لِـ «يَتَكَلَّمُ»: «he speaks».", "feedbackEn": "يَتَكَلَّمُ means “he speaks”."}, {"id": "AR2-L07-V13", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "___ الطَّالِبُ الْكَلِمَةَ فِي الدَّفْتَرِ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “he wrote”.", "options": ["شَرِبَ", "كَتَبَ", "جَلَسَ"], "key": 1, "feedbackAr": "كَتَبَ الطَّالِبُ الْكَلِمَةَ فِي الدَّفْتَرِ.", "feedbackEn": "كَتَبَ expresses “he wrote” here."}, {"id": "AR2-L07-V14", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "___ أَحْمَدُ الْمَاءَ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “he drank”.", "options": ["أَكَلَ", "فَتَحَ", "شَرِبَ"], "key": 2, "feedbackAr": "شَرِبَ أَحْمَدُ الْمَاءَ.", "feedbackEn": "شَرِبَ expresses “he drank” here."}, {"id": "AR2-L07-V15", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "___ الطَّالِبُ الْكِتَابَ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “he opened”.", "options": ["فَتَحَ", "جَلَسَ", "شَرِبَ"], "key": 0, "feedbackAr": "فَتَحَ الطَّالِبُ الْكِتَابَ.", "feedbackEn": "فَتَحَ expresses “he opened” here."}, {"id": "AR2-L07-V16", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "أَسْكُنُ ___ عَجْمَانَ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “in”.", "options": ["مِنْ", "فِي", "عَنْ"], "key": 1, "feedbackAr": "أَسْكُنُ فِي عَجْمَانَ.", "feedbackEn": "فِي expresses “in” here."}, {"id": "AR2-L07-V17", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "أَذْهَبُ ___ الْمَسْجِدِ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “to”.", "options": ["عَلَى", "عَنْ", "إِلَى"], "key": 2, "feedbackAr": "أَذْهَبُ إِلَى الْمَسْجِدِ.", "feedbackEn": "إِلَى expresses “to” here."}, {"id": "AR2-L07-V18", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "الْقَلَمُ ___ الطَّاوِلَةِ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “on”.", "options": ["عَلَى", "مِنْ", "إِلَى"], "key": 0, "feedbackAr": "الْقَلَمُ عَلَى الطَّاوِلَةِ.", "feedbackEn": "عَلَى expresses “on” here."}, {"id": "AR2-L07-V19", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "ذَهَبَ إِلَى الْمَدْرَسَةِ ___ رَجَعَ إِلَى الْبَيْتِ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “then”.", "options": ["مِنْ", "ثُمَّ", "هَلْ"], "key": 1, "feedbackAr": "ذَهَبَ إِلَى الْمَدْرَسَةِ ثُمَّ رَجَعَ إِلَى الْبَيْتِ.", "feedbackEn": "ثُمَّ expresses “then” here."}, {"id": "AR2-L07-V20", "card": "Vocabulary", "skill": "Context", "type": "Complete", "stimulus": "يَتَكَلَّمُ الْمُعَلِّمُ ___ أَقْسَامِ الْكَلِمَةِ.", "ar": "أَكْمِلِ الْجُمْلَةَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.", "en": "Complete the sentence using “about”.", "options": ["إِلَى", "هَلْ", "عَنْ"], "key": 2, "feedbackAr": "يَتَكَلَّمُ الْمُعَلِّمُ عَنْ أَقْسَامِ الْكَلِمَةِ.", "feedbackEn": "عَنْ expresses “about” here."}, {"id": "AR2-L07-C01", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "السَّلَامُ عَلَيْكُمْ.", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["مَعَ السَّلَامَةِ.", "وَعَلَيْكُمُ السَّلَامُ.", "أَنَا مُعَلِّمٌ."], "key": 1, "feedbackAr": "هَذَا رَدُّ التَّحِيَّةِ.", "feedbackEn": "This returns the greeting."}, {"id": "AR2-L07-C02", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "مَا اسْمُكَ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["أَنَا مِنَ الْهِنْدِ.", "أَعْمَلُ فِي مَدْرَسَةٍ.", "اسْمِي أَحْمَدُ."], "key": 2, "feedbackAr": "نَذْكُرُ اسْمَنَا فِي الرَّدِّ.", "feedbackEn": "Give your name."}, {"id": "AR2-L07-C03", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "مِنْ أَيْنَ أَنْتَ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["أَنَا مِنَ الْهِنْدِ.", "أَسْكُنُ فِي عَجْمَانَ.", "أَنَا مُعَلِّمٌ."], "key": 0, "feedbackAr": "نَذْكُرُ بَلَدَنَا فِي الرَّدِّ.", "feedbackEn": "Say where you are from."}, {"id": "AR2-L07-C04", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "أَيْنَ تَسْكُنُ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["أَنَا مُعَلِّمٌ.", "أَسْكُنُ فِي عَجْمَانَ.", "أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ."], "key": 1, "feedbackAr": "نَذْكُرُ مَكَانَ السَّكَنِ.", "feedbackEn": "Give your place of residence."}, {"id": "AR2-L07-C05", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "مَا مِهْنَتُكَ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["اسْمِي أَحْمَدُ.", "أَنَا مِنَ الْهِنْدِ.", "أَنَا مُعَلِّمٌ."], "key": 2, "feedbackAr": "«مِهْنَةٌ» تَعْنِي نَوْعَ الْعَمَلِ.", "feedbackEn": "The question asks for your profession."}, {"id": "AR2-L07-C06", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "أَيْنَ تَعْمَلُ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["أَعْمَلُ فِي مَدْرَسَةٍ.", "اسْمِي أَحْمَدُ.", "أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ."], "key": 0, "feedbackAr": "نَذْكُرُ مَكَانَ الْعَمَلِ.", "feedbackEn": "Give your place of work."}, {"id": "AR2-L07-C07", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "مَاذَا تَدْرُسُ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["أَسْكُنُ فِي عَجْمَانَ.", "أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.", "أَعْمَلُ فِي مَدْرَسَةٍ."], "key": 1, "feedbackAr": "نَذْكُرُ الْمَادَّةَ الَّتِي نَدْرُسُهَا.", "feedbackEn": "Name the subject you study."}, {"id": "AR2-L07-C08", "card": "Conversation", "skill": "Appropriate reply", "type": "Complete", "stimulus": "أَيْنَ الْقَلَمُ؟", "ar": "اخْتَرِ الرَّدَّ الْمُنَاسِبَ.", "en": "Choose the appropriate reply.", "options": ["نَعَمْ، أَفْهَمُ الدَّرْسَ.", "أُرِيدُ أَنْ أَتَعَلَّمَ.", "الْقَلَمُ عَلَى الطَّاوِلَةِ."], "key": 2, "feedbackAr": "«عَلَى الطَّاوِلَةِ» تُحَدِّدُ مَكَانَ الْقَلَمِ.", "feedbackEn": "The reply locates the pen."}, {"id": "AR2-L07-C09", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "هَلْ تَفْهَمُ الدَّرْسَ؟", "ar": "أَجِبْ بِنَعَمْ.", "en": "Answer yes.", "options": ["نَعَمْ، أَفْهَمُ الدَّرْسَ.", "لَا أَفْهَمُ.", "نَعَمْ، أَنَا مُعَلِّمٌ."], "key": 0, "feedbackAr": "هَذَا الرَّدُّ يُؤَكِّدُ فَهْمَ الدَّرْسِ.", "feedbackEn": "This confirms that you understand the lesson."}, {"id": "AR2-L07-C10", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "فِي الْفَصْلِ", "ar": "اطْلُبْ مِنَ الطَّالِبِ فَتْحَ الْكِتَابِ.", "en": "Ask the student to open the book.", "options": ["اُكْتُبِ الْكَلِمَةَ.", "اِفْتَحِ الْكِتَابَ.", "اِقْرَأِ الْجُمْلَةَ."], "key": 1, "feedbackAr": "«اِفْتَحْ» فِعْلُ أَمْرٍ لِلْفَتْحِ.", "feedbackEn": "اِفْتَحْ is the command “open.”"}, {"id": "AR2-L07-C11", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "فِي الْفَصْلِ", "ar": "اطْلُبْ مِنَ الطَّالِبِ كِتَابَةَ الْكَلِمَةِ.", "en": "Ask the student to write the word.", "options": ["اِقْرَأِ الْجُمْلَةَ.", "اِفْتَحِ الْكِتَابَ.", "اُكْتُبِ الْكَلِمَةَ."], "key": 2, "feedbackAr": "«اُكْتُبْ» فِعْلُ أَمْرٍ لِلْكِتَابَةِ.", "feedbackEn": "اُكْتُبْ is the command “write.”"}, {"id": "AR2-L07-C12", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "فِي الْفَصْلِ", "ar": "اطْلُبْ مِنَ الطَّالِبِ قِرَاءَةَ الْجُمْلَةِ.", "en": "Ask the student to read the sentence.", "options": ["اِقْرَأِ الْجُمْلَةَ.", "اُكْتُبِ الْكَلِمَةَ.", "اِفْتَحِ الْكِتَابَ."], "key": 0, "feedbackAr": "«اِقْرَأْ» فِعْلُ أَمْرٍ لِلْقِرَاءَةِ.", "feedbackEn": "اِقْرَأْ is the command “read.”"}, {"id": "AR2-L07-C13", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "بَعْدَ الْمُسَاعَدَةِ", "ar": "اخْتَرْ عِبَارَةَ الشُّكْرِ.", "en": "Choose an expression of thanks.", "options": ["مَعَ السَّلَامَةِ.", "شُكْرًا جَزِيلًا.", "أَنَا مُعَلِّمٌ."], "key": 1, "feedbackAr": "«شُكْرًا جَزِيلًا» عِبَارَةُ شُكْرٍ.", "feedbackEn": "This expression means “thank you very much.”"}, {"id": "AR2-L07-C14", "card": "Conversation", "skill": "Situational language", "type": "Complete", "stimulus": "نِهَايَةُ اللِّقَاءِ", "ar": "اخْتَرْ عِبَارَةَ الْوَدَاعِ.", "en": "Choose a farewell.", "options": ["السَّلَامُ عَلَيْكُمْ.", "مَا اسْمُكَ؟", "مَعَ السَّلَامَةِ."], "key": 2, "feedbackAr": "«مَعَ السَّلَامَةِ» عِبَارَةُ وَدَاعٍ.", "feedbackEn": "This expression means “goodbye.”"}, {"id": "AR2-L07-C15", "card": "Conversation", "skill": "Dialogue order", "type": "Complete", "stimulus": "التَّحِيَّةُ ← الِاسْمُ", "ar": "حَيِّ زَمِيلَكَ، ثُمَّ اسْأَلْهُ عَنِ اسْمِهِ.", "en": "Greet your partner first, then ask their name.", "options": ["السَّلَامُ عَلَيْكُمْ. ثُمَّ: مَا اسْمُكَ؟", "مَا اسْمُكَ؟ ثُمَّ: السَّلَامُ عَلَيْكُمْ.", "السَّلَامُ عَلَيْكُمْ. ثُمَّ: أَيْنَ تَعْمَلُ؟"], "key": 0, "feedbackAr": "نَبْدَأُ بِالتَّحِيَّةِ ثُمَّ نَسْأَلُ عَنِ الِاسْمِ.", "feedbackEn": "Greet your partner before asking their name."}]</script>
+<script>
+"use strict";
+const questions = JSON.parse(document.getElementById("questions").textContent);
+const el = Object.fromEntries(
+  ["menu","menuTitle","cards","cardTitle","back","backResults","speaking","assessment","count","skill","progress","prompt","translation","stimulus","choices","feedback","confirm","next","results","resultTitle","resultSubtitle","score","firstScore","summary","retry","restart"]
+  .map(id => [id, document.getElementById(id)])
+);
+const cardNames = {Parts:"أَقْسَامُ الْكَلِمَةِ",Vocabulary:"الْمُفْرَدَاتُ",Conversation:"الْمُحَادَثَةُ"};
+const cards = Object.fromEntries(Object.keys(cardNames).map(card=>[card,questions.filter(q=>q.card===card)]));
+let activeCard;
+const labels = {Identify:"التَّعَرُّفُ · Identify",Compare:"الْمُقَارَنَةُ · Compare",Apply:"التَّطْبِيقُ · Apply",Syllable:"الْمَقْطَعُ السَّاكِنُ · Closed syllable",Meaning:"الْمَعْنَى · Meaning",Context:"السِّيَاقُ · Context","Appropriate reply":"الرَّدُّ الْمُنَاسِبُ · Appropriate reply","Situational language":"التَّعْبِيرُ الْمُنَاسِبُ · Situational language","Dialogue order":"تَرْتِيبُ الْحِوَارِ · Dialogue order"};
+let set, index, answers, selected, locked, isRetry, firstScore, missed;
+function start(items, retry=false) {
+  set=items;
+  el.menu.hidden=true;
+  el.cardTitle.textContent=cardNames[activeCard]+" · "+activeCard;
+  index=0;
+  answers=[];
+  isRetry=retry;
+  if(!retry) firstScore=null;
+  el.assessment.hidden=false;
+  el.results.hidden=true;
+  showQuestion();
+}
+function select(i, moveFocus=false) {
+  if(locked) return;
+  selected=i;
+  for(const [j, button] of [...el.choices.children].entries()) {
+    button.setAttribute("aria-checked",String(i===j));
+    button.tabIndex=i===j?0:-1;
+  }
+  el.confirm.disabled=false;
+  if(moveFocus) el.choices.children[i].focus();
+}
+function showQuestion() {
+  const q=set[index];
+  selected=null;
+  locked=false;
+  el.count.textContent=`${index+1} / ${set.length}`;
+  el.skill.textContent=labels[q.skill].split(" · ")[1];
+  el.progress.max=set.length;
+  el.progress.value=index;
+  el.prompt.textContent=q.ar;
+  el.translation.textContent=q.en;
+  el.stimulus.textContent=q.stimulus;
+  el.stimulus.lang=/[\u0600-\u06ff]/u.test(q.stimulus)?"ar":"en";
+  el.stimulus.dir=el.stimulus.lang==="ar"?"rtl":"ltr";
+  el.choices.classList.toggle("letters",q.type==="Tap letter");
+  el.choices.classList.toggle("conversation-options",q.card==="Conversation");
+  el.choices.replaceChildren(...q.options.map((option,i)=>{
+    const b=document.createElement("button");
+    b.type="button"; b.className="option"; b.lang=/[\u0600-\u06ff]/u.test(option)?"ar":"en"; b.dir=b.lang==="ar"?"rtl":"ltr"; b.textContent=option;
+    b.setAttribute("role","radio"); b.setAttribute("aria-checked","false");
+    b.tabIndex=i===0?0:-1;
+    b.addEventListener("click",()=>select(i));
+    return b;
+  }));
+  el.confirm.hidden=false; el.confirm.disabled=true;
+  el.next.hidden=true; el.feedback.hidden=true;
+  el.prompt.focus({preventScroll:true});
+}
+el.choices.addEventListener("keydown",event=>{
+  const step={ArrowRight:-1,ArrowLeft:1,ArrowDown:1,ArrowUp:-1}[event.key];
+  if(step===undefined || locked) return;
+  event.preventDefault();
+  const buttons=[...el.choices.children];
+  const current=buttons.indexOf(document.activeElement);
+  select((current+step+buttons.length)%buttons.length,true);
+});
+el.confirm.addEventListener("click",()=>{
+  if(selected===null || locked) return;
+  locked=true;
+  const q=set[index], correct=selected===q.key;
+  answers.push(correct);
+  el.progress.value=index+1;
+  for(const [i,b] of [...el.choices.children].entries()){
+    b.disabled=true;
+    if(i===q.key) b.classList.add("correct");
+    else if(i===selected) b.classList.add("wrong");
+  }
+  const heading=document.createElement("strong"), ar=document.createElement("p"), en=document.createElement("p");
+  heading.textContent=correct?"إِجَابَةٌ صَحِيحَةٌ":"الْإِجَابَةُ الصَّحِيحَةُ: "+q.options[q.key];
+  ar.textContent=q.feedbackAr;
+  en.lang="en"; en.dir="ltr"; en.className="en";
+  en.textContent=(correct?"Correct. ":"Correct answer: "+q.options[q.key]+". ")+q.feedbackEn;
+  el.feedback.replaceChildren(heading,ar,en);
+  el.feedback.classList.toggle("error",!correct);
+  el.feedback.hidden=false;
+  el.confirm.hidden=true;
+  el.next.replaceChildren(document.createTextNode(index+1===set.length?"اِعْرِضِ النَّتِيجَةَ":"السُّؤَالُ التَّالِي"));
+  const sub=document.createElement("span");
+  sub.lang="en"; sub.textContent=index+1===set.length?"View result":"Next question";
+  el.next.append(sub);
+  el.next.hidden=false; el.next.focus();
+});
+el.next.addEventListener("click",()=>{
+  if(!locked) return;
+  index++;
+  if(index<set.length) showQuestion();
+  else showResults();
+});
+function showResults(){
+  const points=answers.filter(Boolean).length;
+  if(!isRetry && firstScore===null) firstScore=points;
+  missed=set.filter((_,i)=>!answers[i]);
+  el.assessment.hidden=true; el.results.hidden=false;
+  el.resultTitle.textContent=isRetry?"نَتِيجَةُ الْإِعَادَةِ":"نَتِيجَةُ التَّدْرِيبِ";
+  el.resultSubtitle.textContent=isRetry?"Retry result":"Full practice result";
+  el.score.textContent=`${points} / ${set.length}`;
+  el.firstScore.hidden=!isRetry;
+  el.firstScore.textContent=`نَتِيجَةُ الْمُحَاوَلَةِ الْكَامِلَةِ · Full attempt: ${firstScore} / ${cards[activeCard].length}`;
+  el.summary.replaceChildren();
+  for(const [skill,label] of Object.entries(labels)){
+    const marks=answers.filter((_,i)=>set[i].skill===skill);
+    if(!marks.length) continue;
+    const li=document.createElement("li"), topic=document.createElement("span"), n=document.createElement("strong");
+    topic.textContent=label; n.dir="ltr"; n.textContent=`${marks.filter(Boolean).length} / ${marks.length}`;
+    li.append(topic,n); el.summary.append(li);
+  }
+  el.retry.hidden=!missed.length;
+  el.speaking.hidden=activeCard!=="Conversation" || isRetry;
+  el.resultTitle.focus();
+}
+el.retry.addEventListener("click",()=>{if(missed.length) start(missed,true)});
+el.restart.addEventListener("click",()=>start(cards[activeCard]));
+function showMenu(){
+  el.assessment.hidden=true; el.results.hidden=true; el.menu.hidden=false;
+  el.menuTitle.focus({preventScroll:true});
+}
+el.back.addEventListener("click",showMenu);
+el.backResults.addEventListener("click",showMenu);
+el.cards.replaceChildren(...Object.entries(cards).map(([card,items])=>{
+  const button=document.createElement("button");
+  button.type="button"; button.className="pick-card";
+  const ar=document.createElement("strong"), en=document.createElement("span");
+  ar.textContent=cardNames[card]; en.lang="en"; en.dir="ltr";
+  en.textContent=(card==="Parts"?"Parts of Speech":card)+" · "+items.length+" questions";
+  button.append(ar,en);
+  button.addEventListener("click",()=>{activeCard=card;start(items)});
+  return button;
+}));
+</script>
+</body>
+</html>
